@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Rafia's Hospital Management System</title>
+  <link rel="stylesheet" href="css/style.css" >
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-hospital-user"></i>
+      <span>Rafia's <strong>HMS</strong></span>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="appointment.html" class="btn-nav">Book Appointment</a></li>
+<div class="nav-buttons">
+    <a href="patient-login.html" class="patient-btn">
+        Patient Login
+    </a>
+
+    <a href="admin.html" class="admin-btn">
+        Admin Login
+    </a>
+</div>
+
+      </ul>
+    </nav>
+  </header>
+
+<section class="hero-slider"> <!-- SLIDE 1 -->
+   <div class="slide active"> 
+    <img src="images/rafia-hospital.jpg" alt="Our Hospital">
+     <div class="slide-content"> 
+      <h1>Compassionate Care, Advanced Medicine</h1>
+       <p> Providing quality healthcare with experienced doctors and modern facilities. </p>
+        <a href="appointment.html" class="hero-btn"> Book Appointment </a>
+       </div> 
+      </div>
+       <!-- SLIDE 2 --> 
+        <div class="slide">
+           <img src="images/hospital-3.png" alt="Hospital Doctors"> 
+           <div class="slide-content"> 
+            <h1>Expert Doctors You Can Trust</h1> 
+            <p> Our experienced medical team is dedicated to your health and wellbeing. </p> 
+            <a href="doctors.html" class="hero-btn"> Meet Our Doctors </a> </div> 
+          </div> 
+          <!-- SLIDE 3 --> 
+        <div class="slide">
+           <img src="images/hospital-2.png" alt="Hospital Doctors"> 
+           <div class="slide-content"> 
+            <h1>Advance Technologies</h1> 
+            <p>Providing quality healthcare with experienced doctors and modern facilities.</p> 
+            <a href="about.html" class="hero-btn"> About Us </a> </div> 
+          </div> 
+          <!-- ARROWS --> 
+           <button class="slider-btn prev" onclick="changeSlide(-1)"> &#10094; </button>
+            <button class="slider-btn next" onclick="changeSlide(1)"> &#10095; </button> 
+            <!-- DOTS --> 
+             <div class="slider-dots">
+               <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span> 
+                <span class="dot" onclick="currentSlide(3)"></span> 
+                
+              </div>
+             </section>
+  <!-- <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Rafia's Hospital Management System</h1>
+      <p>Providing compassionate care and state-of-the-art medical technology to keep your family healthy and secure.</p>
+      <div class="hero-btns">
+        <a href="appointment.html" class="btn-primary">Make an Appointment</a>
+        <a href="services.html" class="btn-secondary">Explore Services</a>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Quick Stats -->
+  <section class="stats-banner">
+    <div class="stat-box">
+      <i class="fa-solid fa-user-doctor"></i>
+      <h3>50+</h3>
+      <p>Specialist Doctors</p>
+    </div>
+    <div class="stat-box">
+      <i class="fa-solid fa-procedures"></i>
+      <h3>200+</h3>
+      <p>Patient Beds</p>
+    </div>
+    <div class="stat-box">
+      <i class="fa-solid fa-clock"></i>
+      <h3>24/7</h3>
+      <p>Emergency Care</p>
+    </div>
+    <div class="stat-box">
+      <i class="fa-solid fa-smile"></i>
+      <h3>10k+</h3>
+      <p>Happy Patients</p>
+    </div>
+  </section>
+  <!-- Why Choose Us -->
+<section class="why-us">
+    <div class="section-title">
+        <h2>Why Choose Rafia's Hospital?</h2>
+        <p>Quality healthcare with compassion, technology and trust.</p>
+    </div>
+
+    <div class="why-us-grid">
+
+        <div class="why-card">
+            <div class="why-icon">🩺</div>
+            <h3>Expert Doctors</h3>
+            <p>Our experienced specialists provide trusted and personalized medical care.</p>
+        </div>
+
+        <div class="why-card">
+            <div class="why-icon">🚑</div>
+            <h3>24/7 Emergency</h3>
+            <p>Round-the-clock emergency services to provide immediate medical assistance.</p>
+        </div>
+
+        <div class="why-card">
+            <div class="why-icon">🔬</div>
+            <h3>Advanced Technology</h3>
+            <p>Modern medical equipment and diagnostic facilities for accurate treatment.</p>
+        </div>
+
+        <div class="why-card">
+            <div class="why-icon">❤️</div>
+            <h3>Patient-Centered Care</h3>
+            <p>We put every patient's comfort, safety and well-being first.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Our Specialists -->
+<section class="specialists">
+    <div class="section-title">
+        <h2>Meet Our Specialists</h2>
+        <p>Experienced professionals dedicated to your health.</p>
+    </div>
+
+    <div class="doctor-preview">
+
+        <div class="doctor-card">
+            <img src="images/doctor1.jpg" alt="Dr. Rafia Muhammadi">
+            <h3>Dr. Rafia Muhammadi</h3>
+            <p>General Physician</p>
+            <span>MBBS, MD</span>
+        </div>
+
+        <div class="doctor-card">
+            <img src="images/doctor2.jpg" alt="Cardiologist">
+            <h3>Dr. Ahmed Khan</h3>
+            <p>Cardiologist</p>
+            <span>MBBS, MD, DM</span>
+        </div>
+
+        <div class="doctor-card">
+            <img src="images/doctor3.jpg" alt="Neurologist">
+            <h3>Dr. Sara Ahmed</h3>
+            <p>Neurologist</p>
+            <span>MBBS, MD</span>
+        </div>
+
+    </div>
+
+    <a href="doctors.html" class="view-doctors-btn">
+        View All Doctors →
+    </a>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>Rafia's HMS</h3>
+        <p>Providing reliable, technology-driven healthcare management solutions.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="appointment.html">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Emergency Contact</h4>
+        <p><i class="fa-solid fa-phone"></i> +1 (800) 123-4567</p>
+        <p><i class="fa-solid fa-envelope"></i> contact@rafias-hms.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Rafia's Hospital Management System. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
